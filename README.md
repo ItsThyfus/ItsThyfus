@@ -26,17 +26,15 @@
 
 ###
 
-<p align="left">🦊 My internet name is Thyfus<br><br>🐍 I am a Python Developer.<br>   <br>🪟 I am a windows user  looking sadly at the better OS, Linux. One day I will join them and be free of windows.<br><br>🛠️ I am a junior developer for Club Floof, working with this goober @VulpoTheDev<br><br>Thats it for my coding life, if your intrested in my personal about me or you just want to stalk me you can check the <br>About me on my other accounts listed below :)</p>
+<p align="left"<br>I mainly work on backends and databases :3<br>   <br>I am still doing my studies, I work on small projects for free for different communities!<br><br>I am a windows user  looking sadly at the better OS, Linux. One day I will join them and be free of windows.<br><br>Thats it for my coding life, if your intrested in my personal about me or you just want to stalk me you can check the <br>About me on my other accounts listed below :)</p>
 
 ###
 
-<div align="left">
-<img src="https://img.shields.io/static/v1?message=:&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"  />     <img src="https://img.shields.io/static/v1?message=:&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  /> 
+<h4 align="left"><ins>Contacts</ins></h3>
 
 ###
 
-thyfus_     eyannthyfus@gmail.com
-</div>
+Discord: eyann__<br>Email: eyannthyfus@gmail.com
 
 ###
 
